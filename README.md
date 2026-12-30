@@ -132,9 +132,10 @@ For machine-readable reporting in CI or an agent harness:
 格式约定全文见 `HANDOFF.md`，空白模板见 `templates/HANDOFF.template.md`，
 干净与故意样本分别在 `tests/clean` 与 `tests/dirty`。
 
-## Publishing metadata (not yet published)
+## Publishing metadata
 
 Repo name: `shiftnote`
 Description: A zero-dependency CLI and handoff-card format that keeps user constraints verbatim across agent sessions.
 Topics: cli, agent-skills, context-management, handoff, open-source, no-dependencies
 Visibility: public
+Repository: https://github.com/caodax/shiftnote
