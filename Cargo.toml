@@ -1,0 +1,12 @@
+[package]
+name = "shiftnote"
+version = "0.1.0"
+edition = "2021"
+description = "A zero-dependency CLI and handoff-card format that keeps user constraints verbatim across agent sessions."
+license = "MIT"
+
+[[bin]]
+name = "shiftnote"
+path = "src/main.rs"
+
+[dependencies]
